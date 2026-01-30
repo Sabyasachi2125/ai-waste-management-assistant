@@ -1,0 +1,139 @@
+# Waste Categories Classification System
+
+## Organic/Biodegradable Waste (WET BIN)
+Materials that naturally decompose and can be composted:
+
+### Kitchen Organic Waste
+- Fruit and vegetable peels
+- Coffee grounds and filters
+- Tea bags (remove staples)
+- Egg shells
+- Nut and seed shells
+- Bread and grain scraps
+- Pasta and rice leftovers
+
+### Garden/Yard Waste
+- Grass clippings
+- Leaves and fallen branches
+- Plant trimmings
+- Flower petals
+- Small wood chips
+- Compostable plant matter
+
+### Characteristics
+- Biodegradable within weeks/months
+- Produces methane in landfills
+- Creates nutrient-rich compost
+- Should be separated for proper decomposition
+
+## Recyclable Materials (DRY/RECYCLABLE BIN)
+Items that can be processed and made into new products:
+
+### Paper and Cardboard
+- Newspapers, magazines
+- Office paper, notebooks
+- Cardboard boxes (clean)
+- Paper bags
+- Junk mail
+
+### Plastics (Check local codes)
+- Bottles (#1 PET, #2 HDPE)
+- Containers (#3-#7)
+- Packaging materials
+- Clean plastic bags
+
+### Metals
+- Aluminum cans
+- Steel/tin cans
+- Clean foil
+- Metal containers
+
+### Glass
+- Beverage bottles
+- Food jars
+- Clear, colored glass
+
+### Characteristics
+- Can be reprocessed multiple times
+- Saves raw materials and energy
+- Reduces manufacturing emissions
+- Requires clean separation
+
+## Hazardous/Electronic Waste (SPECIAL HANDLING)
+Dangerous materials requiring professional disposal:
+
+### Batteries
+- Alkaline batteries
+- Lithium-ion batteries
+- Car batteries
+- Rechargeable batteries
+
+### Electronics
+- Computers, laptops
+- Smartphones, tablets
+- TVs, monitors
+- Printers, keyboards
+
+### Chemicals
+- Paints, solvents
+- Pesticides, herbicides
+- Cleaning chemicals
+- Motor oil
+
+### Medical Items
+- Needles, syringes
+- Expired medications
+- Thermometers
+- Medical devices
+
+### Characteristics
+- Toxic to environment/humans
+- Require special processing
+- Cannot go in regular bins
+- Have dedicated collection points
+
+## Non-Recyclable Waste (LANDFILL BIN)
+Items with no current recycling pathway:
+
+### Contaminated Materials
+- Greasy/oily papers
+- Food-soiled containers
+- Wet cardboard
+- Dirty packaging
+
+### Problem Materials
+- Styrofoam and foam
+- Plastic wrap/film
+- Composite materials
+- Ceramics and dishes
+
+### Other Items
+- Diapers and sanitary products
+- Cigarette butts
+- Pet waste
+- Textiles/clothing
+
+### Characteristics
+- No established recycling markets
+- Contaminates recycling streams
+- Must go to landfill/incineration
+- Look for alternative disposal methods
+
+## Special Category Items
+
+### Textiles/Clothing
+- Donate wearable items
+- Recycle damaged clothing
+- Check textile recycling programs
+
+### Construction Debris
+- Wood scraps
+- Concrete pieces
+- Metal fragments
+- Drywall chunks
+
+### Bulky Items
+- Furniture
+- Appliances
+- Mattresses
+- Large electronics

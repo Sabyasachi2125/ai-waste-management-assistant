@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Waste Management & Recycling Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-recycle"></i>
+                <h1>WasteSmart AI</h1>
+            </div>
+            <div class="user-info">
+                <span id="user-points">Points: 0</span>
+                <span id="user-streak">🔥 Streak: 0</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Input Section -->
+            <section class="input-section">
+                <div class="input-container">
+                    <h2>How should I dispose of this?</h2>
+                    <div class="input-group">
+                        <input 
+                            type="text" 
+                            id="waste-input" 
+                            placeholder="Describe your waste item (e.g., plastic bottle, banana peel)..."
+                            autocomplete="off"
+                        >
+                        <button id="analyze-btn" class="analyze-btn">
+                            <i class="fas fa-search"></i>
+                            Analyze
+                        </button>
+                    </div>
+                    
+                    <div class="location-selector">
+                        <label for="location-select">Location:</label>
+                        <select id="location-select">
+                            <option value="urban">Urban Area</option>
+                            <option value="suburban">Suburban Area</option>
+                            <option value="rural">Rural Area</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chat History -->
+            <section class="chat-section">
+                <div class="chat-header">
+                    <h3>Conversation History</h3>
+                    <button id="clear-chat" class="clear-btn">
+                        <i class="fas fa-trash"></i>
+                        Clear
+                    </button>
+                </div>
+                <div id="chat-history" class="chat-history">
+                    <div class="welcome-message">
+                        <div class="ai-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <p>Hello! I'm your AI Waste Management Assistant. Describe any waste item and I'll tell you how to dispose of it properly, explain its environmental impact, and award you sustainability points!</p>
+                                <p>Try examples like: "plastic bottle", "banana peel", "old laptop", or "paint cans"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Analysis Result Modal -->
+            <div id="result-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <div id="modal-body"></div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="stats-card">
+                <h3>Your Impact</h3>
+                <div class="stat-item">
+                    <span class="stat-label">Total Points:</span>
+                    <span id="sidebar-points" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Current Streak:</span>
+                    <span id="sidebar-streak" class="stat-value">0 🔥</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Items Analyzed:</span>
+                    <span id="items-analyzed" class="stat-value">0</span>
+                </div>
+            </div>
+
+            <div class="quick-reference">
+                <h3>Quick Reference</h3>
+                <div class="bin-types">
+                    <div class="bin-type" data-bin="wet">
+                        <div class="bin-icon green">🧃</div>
+                        <span>Wet/Organic</span>
+                    </div>
+                    <div class="bin-type" data-bin="dry">
+                        <div class="bin-icon blue">♻️</div>
+                        <span>Dry/Recyclable</span>
+                    </div>
+                    <div class="bin-type" data-bin="hazardous">
+                        <div class="bin-icon red">⚠️</div>
+                        <span>Hazardous</span>
+                    </div>
+                    <div class="bin-type" data-bin="landfill">
+                        <div class="bin-icon gray">🗑️</div>
+                        <span>Landfill</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="leaderboard">
+                <h3>Top Contributors</h3>
+                <div id="leaderboard-list">
+                    <p>Loading leaderboard...</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Loading Indicator -->
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="loading-spinner">
+            <i class="fas fa-recycle fa-spin"></i>
+            <p>Analyzing your waste...</p>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
